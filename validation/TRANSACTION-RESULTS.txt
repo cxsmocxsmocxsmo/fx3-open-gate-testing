@@ -1,0 +1,16 @@
+PASS compiled complete profile transitions and bulk sensor records; exact baseline restored
+PASS partial-write rollback positions 128 target state 3
+PASS partial-write rollback positions 256 target state 3
+PASS partial-write rollback positions 384 target state 3
+PASS partial-write rollback positions 512 target state 3
+PASS partial-write rollback positions 640 target state 3
+PASS partial-write rollback positions 128 target state 2
+PASS partial-write rollback positions 256 target state 2
+PASS partial-write rollback positions 384 target state 2
+PASS partial-write rollback positions 512 target state 2
+PASS partial-write rollback positions 640 target state 2
+PASS all tested partial-write failures restore owned bytes for On, capture-Off and playback cleanup
+PASS post-write readback failure rolls back and verifies baseline
+PASS foreign failed-write bytes produce unknown-recovery result and are not overwritten
+PASS duplicate runtime IDs and invalid pointer chain refuse with zero target writes
+LIMIT: domain IO is modeled; native lifecycle serialization and physical camera behavior are not certified

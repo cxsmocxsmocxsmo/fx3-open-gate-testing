@@ -1,0 +1,8 @@
+PASS bounded callback settling at at_record avoids instant sensor-stage abort and retains the real per-write gate
+PASS bounded callback settling at after_record avoids instant sensor-stage abort and retains the real per-write gate
+PASS Movie-context loss refuses writes, keeps originala0000000 separate from rollback error and exact record-write evidence; unknown recovery never READY
+PASS immediate readback catches silently lost write at its actual site, retains expected/actual bytes and verifies clean rollback
+PASS foreign sensor byte is preserved; primary readback and rollback ownership errors retain distinct exact-byte evidence
+PASS runtime record changed after preflight is found before any profile write, with exact owned-byte mismatch evidence
+PASS persistent callback contention exhausts one1000ms shared budget; rollback does not repeat unbounded waits or bypass guard
+LIMIT injected native activity/IO; not a physical reproduction or recording-success proof

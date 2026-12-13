@@ -1,0 +1,7 @@
+PASS physical imaging writes refused unless verified io_write_allowed is true
+PASS read/write DMA direction, own aligned buffer, cross-line preservation and range refusal
+PASS 3200-byte unaligned CP snapshot across51 DMA lines, exact bytes and oversized-read refusal
+PASS AV data / aligned instruction writes, bounded VIPT reservation and readback; no cache coherence claim from emulation
+PASS libmpr COW/protection paths and RX/data-bound preservation
+PASS DMA, allocation, mapping and unsupported-cache refusal with buffer/map/FD cleanup
+LIMIT: DMA, physical mappings and cache effects are modeled; native device behavior still requires supervised hardware validation

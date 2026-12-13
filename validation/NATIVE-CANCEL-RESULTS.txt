@@ -1,0 +1,3 @@
+PASS actual Sony record Run and worker with cancellation flag +0x314=1 return normally, signal event 0x6c false, and never call StartRec
+LIMIT: validation delegates and resource callees are modeled; native UI completion on physical hardware remains untested
+PASS actual libmpr EnterRec dispatcher passes the complete 12-byte payload to the callback, including status at +8

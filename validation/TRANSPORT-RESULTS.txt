@@ -1,0 +1,70 @@
+PASS  normal run: one write, one delete, nothing off the list
+PASS  normal run: the delete comes before the result is read
+PASS  normal run: the library was loaded once and is gone afterwards
+PASS  canned transport result has no measured sites and cannot certify READY
+PASS  foreign libJit.so: stops, nothing written or deleted
+PASS  leftover known libJit.so: auto-deleted first, then normal run completes
+PASS  leftover known libJit.so when delete fails: stops before writing anything
+PASS  --remove-only: removes known leftover without writing
+PASS  --remove-only: nothing present sends neither write nor delete
+PASS  --remove-library: removes explicitly listed library cleanly
+PASS  existing result on RAM disk: stops, nothing written
+PASS  /tmp/jbusy present: stops, nothing written
+PASS  wrong DeviceInfo.xml: stops after known-answer read
+PASS  lazy fallback mount: 0x10000004 auto-mounts work area, completes, and unmounts in finally
+PASS  load failure: library still deleted
+PASS  --require-result: missing result on RAM disk stops before writing
+PASS  --require-result: mismatched result on RAM disk stops before writing
+PASS  --require-result: matching RAM-disk result clears and completes
+PASS  guard refuses all 15 forbidden packet classes
+PASS  single-step Guard refuses a second write in one session
+PASS  MultiStepGuard batch: clears valid toolkit result, executes all steps sequentially in 1 session
+PASS  MultiStepGuard refuses writing unpinned/other-step library while armed for step A
+all checks passed for fx3_702 check; nothing was sent to any device
+PASS  normal run: one write, one delete, nothing off the list
+PASS  normal run: the delete comes before the result is read
+PASS  normal run: the library was loaded once and is gone afterwards
+PASS  normal run: the step's result is read as DONE
+PASS  foreign libJit.so: stops, nothing written or deleted
+PASS  leftover known libJit.so: auto-deleted first, then normal run completes
+PASS  leftover known libJit.so when delete fails: stops before writing anything
+PASS  --remove-only: removes known leftover without writing
+PASS  --remove-only: nothing present sends neither write nor delete
+PASS  --remove-library: removes explicitly listed library cleanly
+PASS  existing result on RAM disk: stops, nothing written
+PASS  /tmp/jbusy present: stops, nothing written
+PASS  wrong DeviceInfo.xml: stops after known-answer read
+PASS  lazy fallback mount: 0x10000004 auto-mounts work area, completes, and unmounts in finally
+PASS  load failure: library still deleted
+PASS  --require-result: missing result on RAM disk stops before writing
+PASS  --require-result: mismatched result on RAM disk stops before writing
+PASS  --require-result: matching RAM-disk result clears and completes
+PASS  guard refuses all 15 forbidden packet classes
+PASS  single-step Guard refuses a second write in one session
+PASS  MultiStepGuard batch: clears valid toolkit result, executes all steps sequentially in 1 session
+PASS  MultiStepGuard refuses writing unpinned/other-step library while armed for step A
+all checks passed for fx3_702 D21; nothing was sent to any device
+PASS  normal run: one write, one delete, nothing off the list
+PASS  normal run: the delete comes before the result is read
+PASS  normal run: the library was loaded once and is gone afterwards
+PASS  normal run: the step's result is read as DONE
+PASS  foreign libJit.so: stops, nothing written or deleted
+PASS  leftover known libJit.so: auto-deleted first, then normal run completes
+PASS  leftover known libJit.so when delete fails: stops before writing anything
+PASS  --remove-only: removes known leftover without writing
+PASS  --remove-only: nothing present sends neither write nor delete
+PASS  --remove-library: removes explicitly listed library cleanly
+PASS  existing result on RAM disk: stops, nothing written
+PASS  /tmp/jbusy present: stops, nothing written
+PASS  wrong DeviceInfo.xml: stops after known-answer read
+PASS  lazy fallback mount: 0x10000004 auto-mounts work area, completes, and unmounts in finally
+PASS  load failure: library still deleted
+PASS  --require-result: missing result on RAM disk stops before writing
+PASS  --require-result: mismatched result on RAM disk stops before writing
+PASS  --require-result: matching RAM-disk result clears and completes
+PASS  guard refuses all 15 forbidden packet classes
+PASS  single-step Guard refuses a second write in one session
+PASS  MultiStepGuard batch: clears valid toolkit result, executes all steps sequentially in 1 session
+PASS  MultiStepGuard refuses writing unpinned/other-step library while armed for step A
+all checks passed for fx3_702 D22; nothing was sent to any device
+PASS offline checks. No camera contacted.

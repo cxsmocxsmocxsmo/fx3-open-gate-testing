@@ -1,0 +1,15 @@
+Candidate reports READY: On 3.8K verified and returned to Movie. Validate original clips and playback separately.
+Known CP output capacity was measured; other pipeline resources and Movie-boot hardware behavior remain experimental. Full cold boot clears retained RAM hooks/profile.
+Candidate reports READY: Off/native recording with playback retained verified and returned to Movie. Validate original clips and playback separately.
+Known CP output capacity was measured; other pipeline resources and Movie-boot hardware behavior remain experimental. Full cold boot clears retained RAM hooks/profile.
+Candidate reports READY: Off/native recording with playback retained verified and returned to Movie. Validate original clips and playback separately.
+Known CP output capacity was measured; other pipeline resources and Movie-boot hardware behavior remain experimental. Full cold boot clears retained RAM hooks/profile.
+Candidate reports READY: On 3.8K verified and returned to Movie. Validate original clips and playback separately.
+Known CP output capacity was measured; other pipeline resources and Movie-boot hardware behavior remain experimental. Full cold boot clears retained RAM hooks/profile.
+PASS V12 journal read completed; this is not an On/Off/recording verdict.
+PASS Movie-boot On with warm history and automatic Off routes; resource capacity/pool/sample gates and before-write checkpoint order; timing; ten hooks; recovery separation; later USB state; malformed/torn export refusal
+LIMIT synthetic compiled-integration reports; no physical Movie-boot recording proof
+PASS V12 requires READY and post-Movie readback/context/checkpoint; rejects earlier partial success
+Transaction primary= 0xa0000000 rollback= 0x0 recovery= 0 domain/address= 0 0x0 valid prefix= 0 expected/actual= 0x0 0x0
+Transaction primary= 0x0 rollback= 0xe6000000 recovery= 0 domain/address= 0 0x0 valid prefix= 0 expected/actual= 0x0 0x0
+PASS V12 primary/rollback/guard/native-phase evidence validation and success refuses any unverified recovery

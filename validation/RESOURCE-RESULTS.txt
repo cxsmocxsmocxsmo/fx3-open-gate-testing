@@ -1,0 +1,2 @@
+PASS final-node undersize refusal, all32 units checked with bounded16 samples, known-layout future-capacity route with no current output allocations, misaligned pool refusal
+LIMIT only known CP output allocation capacity; no native allocator or DMA hardware execution

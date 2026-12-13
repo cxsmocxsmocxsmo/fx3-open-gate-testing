@@ -1,0 +1,6 @@
+readcheck 1 level 21
+euid 0
+== level 21
+TEXT_BINDINGS: 0x7f765e67c4 0x7f765e67c4 0x7f44e208c0 0x7f765e65d0
+DONE: every site holds the target bytes; V12 guarded Open Gate test installed; imaging Off until selected
+== done, bytes written before this line: 80

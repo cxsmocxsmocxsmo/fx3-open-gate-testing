@@ -1,0 +1,7 @@
+PASS actual native guarded NRT block: 3840 2160 aspect 1 -> 3840 2560 explicit aspect valid 0 ; valid empty-string object and adjacent stack preserved
+PASS actual native guarded NRT block: 4096 2160 aspect 2 -> 4096 2160 explicit aspect valid 1 ; valid empty-string object and adjacent stack preserved
+PASS actual native guarded NRT block: 1920 1080 aspect 1 -> 1920 1080 explicit aspect valid 1 ; valid empty-string object and adjacent stack preserved
+PASS actual native guarded NRT block: 1280 720 aspect 1 -> 1280 720 explicit aspect valid 1 ; valid empty-string object and adjacent stack preserved
+PASS actual native guarded NRT block: 7680 4320 aspect 1 -> 7680 4320 explicit aspect valid 1 ; valid empty-string object and adjacent stack preserved
+PASS native Off block writes original 3840x2160 / aspect valid; all 14 instructions restore exactly; VideoFrame and subsequent native metadata code unchanged
+LIMIT: validated native instruction behavior, not a new physical recording or downstream editor/gyro compatibility result; nominal Sony VideoFrame token retained

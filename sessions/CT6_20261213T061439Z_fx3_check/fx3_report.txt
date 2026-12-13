@@ -1,0 +1,90 @@
+ILME-FX3 7.02 check, 2026-12-13 01:14:45
+fx3read fx3read_v2 check for ILME-FX3 7.02; read-only
+VERDICT READY (stock preflight)
+identity: 7 same, 0 differ
+kernel: Linux version 4.9.337-scel+ (jp10239@dic-build-scm-u20-028) (gcc version 6.4.0 (20201211 (Sony CE Linux 14.0.1.0)) ) #1 SMP PREEMPT Thu Dec 25 08:15:40 JST 2025
+command line: init=/sbin/init ramdisk_size=8192 rw noatime slab_max_order=0 page_alloc.minkb=128 page_alloc.lokb=10240 page_alloc.hikb=11264 swiotlb=noforce threadirqs manage.irqd=129 pcie_pme=nomsi pcie_hp=nomsi coredump.coremode=1 heap_profile.records=0 adrs_conv.debug=1 adrs_conv.null=Y wdt.timeout=500 warm.mode=2 warm.zerolen=64 basic.prof_path=/log/ssbi_prof.bin udif.perr_enable=0 coherent_pool=384K cfg.uart=1 exception.stop=1 error.remote=2 pm.pasr0=0xFE dwc3.dwc3_typec_flipped=1 pcie.noaer1=1 pcie.noaer2=1 pcie.vboost1=4 pcie.vboost2=4 pcie.aspm0=3 pcie.aspm1=3 pcie.aspm2=3 pcie.aspm4=3 pcie.tmo1=1 pcie.axitmo1=1 pcie.tmo2=1 pcie.axitmo2=1 pcie.prsntmo1=50 pcie.prsntH_1=50 pcie.prsntL1_1=0 pcie.prsntL2_1=0 pcie.prsntmo2=50 pcie.prsntH_2=50 pcie.prsntL1_2=0 pcie.prsntL2_2=0 error.abt_o=17,6 error.abt_i0=17,5 error.led=18,0 pm.poff=18,6 pcie.prsnt2=17,19 error.alg_i=17,17 pcie.prsnt1=17,20 ip=off root=/dev/ram0 rootfstype=ext2 console=ttynull0 exception.reboot=1 wdt.mode=1 stack_usage=0 initrd=0x408000000,0x1000000 boottime=0x00020000@0x400020000 klog.addr=0x400040000 klog.size=0x40000 pm.resume=0x403E21050 pm.sus_error=0x403E21064 wbi_memclr=0x403E210EC mem=4G memrsv=0x400000@0x402000000 tmonitor.addr=0x402000000 tmonitor.size=0x400000 tmonitor.mask=0xF memrsv=0x00001000@0x400000000 memrsv=0x00060000@0x400020000 memrsv=0x01000000@0x401000000:ex memrsv=0x00200000@0x403e00000:uc memrsv=0x00600000@0x404000000 memrsv=0x01000000@0x405000000 memrsv=0x00200000@0x410000000 memrsv=0x09E00000@0x410200000:uc memrsv=0x04000000@0x420000000 memrsv=0x0C400000@0x424000000 memrsv=0xCFC00000@0x430400000:uc wbimem=0x00022000@0x403E00000 wbimem=0x00780000@0x405000000 wbimem=0x00224000@0x410200000 wbimem=0x00BA0000@0x410524000
+  coprocessor C                0xc53598 len 4    STOCK  (0b000000)
+  coprocessor R1+0x0           0xc54040 len 2    STOCK  (0500)
+  coprocessor R1+0x4           0xc54044 len 2    STOCK  (0300)
+  coprocessor R2+0x0           0xc549d0 len 2    STOCK  (0500)
+  coprocessor R2+0x4           0xc549d4 len 2    STOCK  (0300)
+  coprocessor D+0x4            0xc54ce4 len 2    STOCK  (de01)
+  coprocessor T.tim            0xc542b0 len 24   STOCK  (0)
+  coprocessor T.tim_b          0xc54670 len 24   STOCK  (0)
+  coprocessor W+0x12           0xd47186 len 4    STOCK  (26000600)
+  coprocessor W+0x1a           0xd4718e len 2    STOCK  (5809)
+  coprocessor A+0x16           0xd4777a len 2    STOCK  (0100)
+  coprocessor A+0x1a           0xd4777e len 2    STOCK  (1900)
+  coprocessor A+0x1e           0xd47782 len 2    STOCK  (0200)
+  coprocessor LC+0x8           0xd47c3c len 2    STOCK  (dc00)
+  coprocessor LC+0xc           0xd47c40 len 2    STOCK  (eb00)
+  coprocessor CR+0x6           0xc53926 len 2    STOCK  (dc00)
+  coprocessor CR+0x12          0xc53932 len 2    STOCK  (0200)
+  coprocessor G                0xbfb192 len 2    STOCK  (dc00)
+  coprocessor L                0xd47e9e len 8    STOCK  (68055c056a026a02)
+  coprocessor record_left      0xbb31d8 len 3000 STOCK  (0)
+  coprocessor record_right     0xbb3d90 len 3000 STOCK  (0)
+  coprocessor stored_record    0x01fde5c4 len 348  OTHER (not counted: filled at run time)  (12)
+  coprocessor outsize          0x013c31c8 len 4    STOCK  (000f7008)
+  coprocessor outsize_guard0   0x013c31c0 len 8    STOCK  (000f70083e040000)
+  coprocessor outsize_guard1   0x013c31cc len 4    STOCK  (d9020000)
+  coprocessor screen0          0x1df6a8 len 4    STOCK  (4ff0030a)
+  coprocessor screen1          0x1df6ac len 4    STOCK  (0825dfe8)
+  coprocessor screen2          0x1df700 len 4    STOCK  (4ff02d0a)
+  coprocessor screen3          0x1df704 len 4    STOCK  (682506e0)
+  coprocessor screen4          0x1df708 len 4    STOCK  (4ff0030a)
+  coprocessor screen5          0x1df70c len 4    STOCK  (082502e0)
+  coprocessor screen6          0x1df710 len 4    STOCK  (4ff00f0a)
+  coprocessor screen7          0x1df714 len 4    STOCK  (2c257869)
+  coprocessor screen8          0x1df7b8 len 4    STOCK  (4ff0090e)
+  coprocessor screen9          0x1df7bc len 4    STOCK  (102007e0)
+  coprocessor screen10         0x5faf34 len 4    STOCK  (18d10428)
+  coprocessor screen11         0x5faf68 len 4    STOCK  (042841d1)
+  coprocessor screen12         0xd2e528 len 4    STOCK  (00003c00)
+  coprocessor screen13         0xd2e52c len 4    STOCK  (80026801)
+  coprocessor screen14         0xd2e550 len 4    STOCK  (00002600)
+  coprocessor screen15         0xd2e554 len 4    STOCK  (80029401)
+  coprocessor screen16         0xd2e578 len 4    STOCK  (00003c00)
+  coprocessor screen17         0xd2e57c len 4    STOCK  (80026801)
+  coprocessor screen18         0xd2e5a0 len 4    STOCK  (00003c00)
+  coprocessor screen19         0xd2e5a4 len 4    STOCK  (80026801)
+  coprocessor screen20         0xd2e5c8 len 4    STOCK  (00002600)
+  coprocessor screen21         0xd2e5cc len 4    STOCK  (80029401)
+  coprocessor screen22         0xd2e5f0 len 4    STOCK  (00003c00)
+  coprocessor screen23         0xd2e5f4 len 4    STOCK  (80026801)
+  coprocessor screen24         0xd2e618 len 4    STOCK  (00003c00)
+  coprocessor screen25         0xd2e61c len 4    STOCK  (80026801)
+  coprocessor screen26         0xd2e640 len 4    STOCK  (00002600)
+  coprocessor screen27         0xd2e644 len 4    STOCK  (80029401)
+  coprocessor screen28         0xd2e668 len 4    STOCK  (00003c00)
+  coprocessor screen29         0xd2e66c len 4    STOCK  (80026801)
+  lm 0x21fb0c at 0x7f527f4b0c bytes 20040054  STOCK
+  lm 0x21fc68 at 0x7f527f4c68 bytes 80030054  STOCK
+  lm 0x21ff3c at 0x7f527f4f3c bytes 060e8152  STOCK
+  lm 0x220074 at 0x7f527f5074 bytes 060e8152  STOCK
+  lm 0x222330 at 0x7f527f7330 bytes 01c08352  STOCK
+  lm 0x222334 at 0x7f527f7334 bytes 011ca272  STOCK
+  lm 0x250264 at 0x7f52825264 bytes a0ff08a9  STOCK
+  lm 0x250268 at 0x7f52825268 bytes e20315aa  STOCK
+  lm 0x25026c at 0x7f5282526c bytes 80ba4079  STOCK
+  lm 0x250274 at 0x7f52825274 bytes bf630239  STOCK
+  lm 0x250278 at 0x7f52825278 bytes a07300b9  STOCK
+  lm 0x25027c at 0x7f5282527c bytes 80be4079  STOCK
+  lm 0x250280 at 0x7f52825280 bytes bf030239  STOCK
+  lm 0x250284 at 0x7f52825284 bytes a07700b9  STOCK
+  lm 0x250288 at 0x7f52825288 bytes 20008052  STOCK
+  lm 0x25028c at 0x7f5282528c bytes bfa30239  STOCK
+  lm 0x250290 at 0x7f52825290 bytes a0e30139  STOCK
+  lm 0x250294 at 0x7f52825294 bytes 804a40b9  STOCK
+  lm 0x250298 at 0x7f52825298 bytes bfaf00b9  STOCK
+  lm 0x25029c at 0x7f5282529c bytes a07f00b9  STOCK
+  lm 0x2cb10e at 0x7f528a010e bytes 7008  STOCK
+  lm 0x2cb13e at 0x7f528a013e bytes 7008  STOCK
+  lm 0x2cb186 at 0x7f528a0186 bytes 7008  STOCK
+  lm 0x2cb1b6 at 0x7f528a01b6 bytes 7008  STOCK
+  guard unit_rows_0_2 0x395068 len 48  SAME
+  guard clip_rows_2_7 0x39337c len 96  SAME
+  guard descriptors_0_3 0x395108 len 576  SAME
+  av-cam.bin sites: 101 stock, 0 target, 0 other
+no problem lines

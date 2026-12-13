@@ -1,0 +1,3 @@
+ILME-FX3 7.02 step D21: V12 RAM candidate: ordinary Movie boot, native Photo apply/Movie readback, per-write/checkpoint bounded callback settling, immediate readback, separate primary/rollback evidence, immediate fault latch, READY required
+OUTCOME: DONE
+DONE: every site holds the target bytes; V12 guarded Open Gate test installed; imaging Off until selected

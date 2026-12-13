@@ -1,0 +1,50 @@
+{
+  "name": "V12 Guarded Open Gate supervised RAM test candidate",
+  "camera_contacted_during_build": false,
+  "hardware_validated": false,
+  "optimization": "all payload and test-core units -Oz",
+  "payloads": {
+    "D21": {
+      "sha256": "4ee12b7786897edf047277398dd8e2d539a36b527d991919bc56448818bb1d66",
+      "bytes": 59632,
+      "relative_relocations": 16,
+      "init": "0xe90c"
+    },
+    "D22": {
+      "sha256": "3083d1becf6e8b707de352288aab26ccc8ed2076908b0c4d7e7de686e6f70e26",
+      "bytes": 5048,
+      "relative_relocations": 0,
+      "init": "0x16ac"
+    }
+  },
+  "unchanged_v11_components_sha256": {
+    "io_bridge.c": "6b5246e4e509c8d3f1100d4f63a7e2705cf75dea60c41b5d5f7311b6573a8425",
+    "og_sites.h": "225a3eafefb5a688ee6b77297284c725bc3071c8921817c7dba09b50dff01270",
+    "og_l5_records.h": "7a1ce77041adc63059c318b990a4efdd3aced67981dabd5a5ca445cf32fd1edb",
+    "resource_check.c": "d304dcaab91b0dfcede5cd68faf640e151bf2e8eb706e66e63dc922820adbcc5",
+    "mode_guards.h": "5cde35357c071b643d68b83534ed3fdbddbfc92d0021ce0eb870ab9c92c456e2",
+    "backend_native_guards.h": "85e2223843ff9097fe65bcfd5950948cf7430b6944d8386add07463607d99739"
+  },
+  "v11_review": {
+    "input_zip_sha256": "26b1c6118eebb00a3d4ad48ee1f6d47f522f350bb6d9ad6738e2d7e016c9087a",
+    "finding": "capacity/preflight passed; apply reached sensor0; rollback unverified; primary error overwritten; no intentional MODE/REC input",
+    "unproven_trigger": "native mode change, transient callback or IO/runtime mismatch; rejected Movie event may be from USB collection"
+  },
+  "fixes": [
+    "preserve first primary and rollback failures separately with recovery verdict",
+    "recheck both runtime records before profile changes and each record before update",
+    "immediate changed-site and owned-record readback, full target checks retained",
+    "per-write/checkpoint worker-only callback settling with shared1000ms monotonic budget",
+    "immediate fault latch before failure cleanup/logging",
+    "phase-context native events plus guard flags/modes/options/raw-record/activity and bounded expected/actual prefixes",
+    "READY and post-Movie full read-only verification retained; no forced Movie over unknown state"
+  ],
+  "physical_limits": [
+    "V12 recording/stop/Off/playback not yet tested",
+    "polling is not atomic exclusion of every native callback",
+    "true context change still refuses and may leave partial state requiring cold boot",
+    "native/driver/filesystem calls cannot be preempted by the polling budget",
+    "card diagnostics require idle; RAM evidence may be lost on battery pull",
+    "known CP output capacity is not a full sensor/allocator/driver guarantee"
+  ]
+}

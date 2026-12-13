@@ -1,0 +1,95 @@
+{
+ "test": "CT6",
+ "stage": "fx3_D21",
+ "started_utc": "20261213T061459Z",
+ "status": "completed",
+ "error": null,
+ "pmca_commit": "a82f5baaa8e9c3d9f28f94699e860fb2e48cc8e0",
+ "predictions_sha256": "2adfd2030801396a2ffe77986aaf41fb63f47f5ae4f21947c50d7a008f48a834",
+ "python": "3.10.6",
+ "files": {
+  "readcheck_result.txt": {
+   "bytes": 257,
+   "sha256": "f83411a4cad6b0a49a06db4531de6317fcf4f6e58c3e57a09a988495b6c30857"
+  },
+  "fx3_report.txt": {
+   "bytes": 361,
+   "sha256": "d23262032247d0e7b0860a63d86377e14f7ddfe0231ced49ca91da8fbdc17042"
+  }
+ },
+ "results": {
+  "body_id": "fx3_702",
+  "firmware_shown_on_camera": "7.02",
+  "model": "ILME-FX3",
+  "which": "D21",
+  "library_sha256": "4ee12b7786897edf047277398dd8e2d539a36b527d991919bc56448818bb1d66",
+  "pc": {
+   "platform": "Windows-10-10.0.26200-SP0",
+   "python": "3.10.6"
+  },
+  "libusb_backend": "usb.backend.libusb0",
+  "msc_usb_id": "054c:0da1",
+  "msc_inquiry": {
+   "manufacturer": "Sony",
+   "model": "DSC"
+  },
+  "auth_msc": {
+   "answers": [
+    8,
+    4,
+    8,
+    4,
+    8,
+    4,
+    6
+   ],
+   "rounds_passed": 3,
+   "closed": true,
+   "variant": "sha256"
+  },
+  "service_interface_class": 255,
+  "camera_usb_identity": {
+   "msc_usb_id": "054c:0da1",
+   "service_usb_id": "054c:0336",
+   "serial_sha256": "dbd35ad2f3ed8686c9c342dd760f65e24ab80426c1db3114284d8fee181dd18b",
+   "msc_inquiry": {
+    "manufacturer": "Sony",
+    "model": "DSC"
+   }
+  },
+  "service_usb_id": "054c:0336",
+  "ct6": {
+   "library_bytes": 59632,
+   "library_sha256": "4ee12b7786897edf047277398dd8e2d539a36b527d991919bc56448818bb1d66",
+   "library_sent": true,
+   "clear_status": 0,
+   "write_status": 0,
+   "remove_status": 0,
+   "library_on_camera_after": false,
+   "result_found": true,
+   "result_path": "/tmp_wbshd/readcheck_result.txt",
+   "result": {
+    "bytes": 257,
+    "sha256": "f83411a4cad6b0a49a06db4531de6317fcf4f6e58c3e57a09a988495b6c30857",
+    "header_ok": true,
+    "euid": "see the result",
+    "sections": [
+     "== level 21",
+     "== done, bytes written before this line: 80"
+    ],
+    "problems": 0,
+    "complete": true,
+    "s3": {
+     "step": "D21",
+     "what": "V12 RAM candidate: ordinary Movie boot, native Photo apply/Movie readback, per-write/checkpoint bounded callback settling, immediate readback, separate primary/rollback evidence, immediate fault latch, READY required",
+     "outcome": "DONE",
+     "ok": true,
+     "outcome_line": "DONE: every site holds the target bytes; V12 guarded Open Gate test installed; imaging Off until selected",
+     "problem_lines": [],
+     "diagnostic_problem_lines": []
+    }
+   }
+  },
+  "stop_request_sent": false
+ }
+}

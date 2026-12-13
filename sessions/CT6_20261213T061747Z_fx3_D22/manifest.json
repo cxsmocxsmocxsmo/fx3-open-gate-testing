@@ -1,0 +1,95 @@
+{
+ "test": "CT6",
+ "stage": "fx3_D22",
+ "started_utc": "20261213T061747Z",
+ "status": "completed",
+ "error": null,
+ "pmca_commit": "a82f5baaa8e9c3d9f28f94699e860fb2e48cc8e0",
+ "predictions_sha256": "2adfd2030801396a2ffe77986aaf41fb63f47f5ae4f21947c50d7a008f48a834",
+ "python": "3.10.6",
+ "files": {
+  "readcheck_result.txt": {
+   "bytes": 14839,
+   "sha256": "b321c184bfc5d957e8df1279850eefa9bbb80e29658644d71ed3b1958d8aa0bf"
+  },
+  "fx3_report.txt": {
+   "bytes": 160,
+   "sha256": "4c83805114b8dab556bdffa4a268c4c285e40fea81078db570b2afa72f7ccbb9"
+  }
+ },
+ "results": {
+  "body_id": "fx3_702",
+  "firmware_shown_on_camera": "7.02",
+  "model": "ILME-FX3",
+  "which": "D22",
+  "library_sha256": "3083d1becf6e8b707de352288aab26ccc8ed2076908b0c4d7e7de686e6f70e26",
+  "pc": {
+   "platform": "Windows-10-10.0.26200-SP0",
+   "python": "3.10.6"
+  },
+  "libusb_backend": "usb.backend.libusb0",
+  "msc_usb_id": "054c:0da1",
+  "msc_inquiry": {
+   "manufacturer": "Sony",
+   "model": "DSC"
+  },
+  "auth_msc": {
+   "answers": [
+    8,
+    4,
+    8,
+    4,
+    8,
+    4,
+    6
+   ],
+   "rounds_passed": 3,
+   "closed": true,
+   "variant": "sha256"
+  },
+  "service_interface_class": 255,
+  "camera_usb_identity": {
+   "msc_usb_id": "054c:0da1",
+   "service_usb_id": "054c:0336",
+   "serial_sha256": "dbd35ad2f3ed8686c9c342dd760f65e24ab80426c1db3114284d8fee181dd18b",
+   "msc_inquiry": {
+    "manufacturer": "Sony",
+    "model": "DSC"
+   }
+  },
+  "service_usb_id": "054c:0336",
+  "ct6": {
+   "library_bytes": 5048,
+   "library_sha256": "3083d1becf6e8b707de352288aab26ccc8ed2076908b0c4d7e7de686e6f70e26",
+   "library_sent": true,
+   "clear_status": 0,
+   "write_status": 0,
+   "remove_status": 0,
+   "library_on_camera_after": false,
+   "result_found": true,
+   "result_path": "/tmp_wbshd/readcheck_result.txt",
+   "result": {
+    "bytes": 14839,
+    "sha256": "b321c184bfc5d957e8df1279850eefa9bbb80e29658644d71ed3b1958d8aa0bf",
+    "header_ok": true,
+    "euid": "see the result",
+    "sections": [
+     "== level 22",
+     "== done"
+    ],
+    "problems": 0,
+    "complete": true,
+    "s3": {
+     "step": "D22",
+     "what": "Collect V12 primary/rollback/guard/event-phase diagnostics and journal; retain hooks/profile until full cold boot",
+     "outcome": "UNKNOWN",
+     "ok": false,
+     "outcome_line": null,
+     "problem_lines": [],
+     "diagnostic_problem_lines": []
+    }
+   }
+  },
+  "stop_request_sent": false
+ }
+}

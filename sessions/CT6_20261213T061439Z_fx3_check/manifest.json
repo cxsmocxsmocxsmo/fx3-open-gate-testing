@@ -1,0 +1,541 @@
+{
+ "test": "CT6",
+ "stage": "fx3_check",
+ "started_utc": "20261213T061439Z",
+ "status": "completed",
+ "error": null,
+ "pmca_commit": "a82f5baaa8e9c3d9f28f94699e860fb2e48cc8e0",
+ "predictions_sha256": "2adfd2030801396a2ffe77986aaf41fb63f47f5ae4f21947c50d7a008f48a834",
+ "python": "3.10.6",
+ "files": {
+  "readcheck_result.txt": {
+   "bytes": 101907,
+   "sha256": "0d20af7f553803e870b3ad4d90d9d711f420dabc1d3f6aed61c0214eaa0ba15a"
+  },
+  "fx3_report.txt": {
+   "bytes": 7151,
+   "sha256": "5aed66090f2f2c8ca1e771a60170bd7ea08bf3fc9cfe68eb26c9b908e8510549"
+  }
+ },
+ "results": {
+  "body_id": "fx3_702",
+  "firmware_shown_on_camera": "7.02",
+  "model": "ILME-FX3",
+  "which": "check",
+  "library_sha256": "f840c3c7f05ea4897a73ed5a157956b2db91ef6e526aead34493633916584d1c",
+  "pc": {
+   "platform": "Windows-10-10.0.26200-SP0",
+   "python": "3.10.6"
+  },
+  "libusb_backend": "usb.backend.libusb0",
+  "msc_usb_id": "054c:0da1",
+  "msc_inquiry": {
+   "manufacturer": "Sony",
+   "model": "DSC"
+  },
+  "auth_msc": {
+   "answers": [
+    8,
+    4,
+    8,
+    4,
+    8,
+    4,
+    6
+   ],
+   "rounds_passed": 3,
+   "closed": true,
+   "variant": "sha256"
+  },
+  "service_interface_class": 255,
+  "camera_usb_identity": {
+   "msc_usb_id": "054c:0da1",
+   "service_usb_id": "054c:0336",
+   "serial_sha256": "dbd35ad2f3ed8686c9c342dd760f65e24ab80426c1db3114284d8fee181dd18b",
+   "msc_inquiry": {
+    "manufacturer": "Sony",
+    "model": "DSC"
+   }
+  },
+  "service_usb_id": "054c:0336",
+  "ct6": {
+   "library_bytes": 57856,
+   "library_sha256": "f840c3c7f05ea4897a73ed5a157956b2db91ef6e526aead34493633916584d1c",
+   "library_sent": true,
+   "write_status": 0,
+   "remove_status": 0,
+   "library_on_camera_after": false,
+   "result_found": true,
+   "result_path": "/tmp_wbshd/readcheck_result.txt",
+   "result": {
+    "bytes": 101907,
+    "sha256": "0d20af7f553803e870b3ad4d90d9d711f420dabc1d3f6aed61c0214eaa0ba15a",
+    "header_ok": true,
+    "euid": "not read",
+    "sections": [
+     "== file /proc/version",
+     "== end 161 bytes",
+     "== file /proc/cmdline",
+     "== end 1729 bytes",
+     "== file /proc/iomem",
+     "== end 1912 bytes",
+     "== file /proc/mounts",
+     "== end 2529 bytes",
+     "== file /proc/modules",
+     "== end 2958 bytes",
+     "== file /proc/meminfo",
+     "== end 1081 bytes",
+     "== file /proc/self/status",
+     "== end 930 bytes",
+     "== file /proc/self/maps",
+     "== end 80780 bytes",
+     "== identity: files of this process",
+     "== coprocessor memory, read-only",
+     "== identity: coprocessor code pages",
+     "== coprocessor sites",
+     "== main-processor sites: libmpr.so in this process",
+     "== main-processor sites: av-cam.bin in kernel memory",
+     "== summary",
+     "== done"
+    ],
+    "problems": 0,
+    "complete": true,
+    "s3": {
+     "header": "fx3read fx3read_v2 check for ILME-FX3 7.02; read-only",
+     "verdict": "VERDICT READY (stock preflight)",
+     "state": "stock",
+     "ready": true,
+     "identity_same": 7,
+     "identity_differs": 0,
+     "coprocessor_sites": [
+      {
+       "name": "C",
+       "address": "0xc53598",
+       "length": 4,
+       "shown": "0b000000",
+       "state": "STOCK"
+      },
+      {
+       "name": "R1+0x0",
+       "address": "0xc54040",
+       "length": 2,
+       "shown": "0500",
+       "state": "STOCK"
+      },
+      {
+       "name": "R1+0x4",
+       "address": "0xc54044",
+       "length": 2,
+       "shown": "0300",
+       "state": "STOCK"
+      },
+      {
+       "name": "R2+0x0",
+       "address": "0xc549d0",
+       "length": 2,
+       "shown": "0500",
+       "state": "STOCK"
+      },
+      {
+       "name": "R2+0x4",
+       "address": "0xc549d4",
+       "length": 2,
+       "shown": "0300",
+       "state": "STOCK"
+      },
+      {
+       "name": "D+0x4",
+       "address": "0xc54ce4",
+       "length": 2,
+       "shown": "de01",
+       "state": "STOCK"
+      },
+      {
+       "name": "T.tim",
+       "address": "0xc542b0",
+       "length": 24,
+       "shown": "0",
+       "state": "STOCK"
+      },
+      {
+       "name": "T.tim_b",
+       "address": "0xc54670",
+       "length": 24,
+       "shown": "0",
+       "state": "STOCK"
+      },
+      {
+       "name": "W+0x12",
+       "address": "0xd47186",
+       "length": 4,
+       "shown": "26000600",
+       "state": "STOCK"
+      },
+      {
+       "name": "W+0x1a",
+       "address": "0xd4718e",
+       "length": 2,
+       "shown": "5809",
+       "state": "STOCK"
+      },
+      {
+       "name": "A+0x16",
+       "address": "0xd4777a",
+       "length": 2,
+       "shown": "0100",
+       "state": "STOCK"
+      },
+      {
+       "name": "A+0x1a",
+       "address": "0xd4777e",
+       "length": 2,
+       "shown": "1900",
+       "state": "STOCK"
+      },
+      {
+       "name": "A+0x1e",
+       "address": "0xd47782",
+       "length": 2,
+       "shown": "0200",
+       "state": "STOCK"
+      },
+      {
+       "name": "LC+0x8",
+       "address": "0xd47c3c",
+       "length": 2,
+       "shown": "dc00",
+       "state": "STOCK"
+      },
+      {
+       "name": "LC+0xc",
+       "address": "0xd47c40",
+       "length": 2,
+       "shown": "eb00",
+       "state": "STOCK"
+      },
+      {
+       "name": "CR+0x6",
+       "address": "0xc53926",
+       "length": 2,
+       "shown": "dc00",
+       "state": "STOCK"
+      },
+      {
+       "name": "CR+0x12",
+       "address": "0xc53932",
+       "length": 2,
+       "shown": "0200",
+       "state": "STOCK"
+      },
+      {
+       "name": "G",
+       "address": "0xbfb192",
+       "length": 2,
+       "shown": "dc00",
+       "state": "STOCK"
+      },
+      {
+       "name": "L",
+       "address": "0xd47e9e",
+       "length": 8,
+       "shown": "68055c056a026a02",
+       "state": "STOCK"
+      },
+      {
+       "name": "record_left",
+       "address": "0xbb31d8",
+       "length": 3000,
+       "shown": "0",
+       "state": "STOCK"
+      },
+      {
+       "name": "record_right",
+       "address": "0xbb3d90",
+       "length": 3000,
+       "shown": "0",
+       "state": "STOCK"
+      },
+      {
+       "name": "stored_record",
+       "address": "0x01fde5c4",
+       "length": 348,
+       "shown": "12",
+       "state": "OTHER (not counted: filled at run time)"
+      },
+      {
+       "name": "outsize",
+       "address": "0x013c31c8",
+       "length": 4,
+       "shown": "000f7008",
+       "state": "STOCK"
+      },
+      {
+       "name": "outsize_guard0",
+       "address": "0x013c31c0",
+       "length": 8,
+       "shown": "000f70083e040000",
+       "state": "STOCK"
+      },
+      {
+       "name": "outsize_guard1",
+       "address": "0x013c31cc",
+       "length": 4,
+       "shown": "d9020000",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen0",
+       "address": "0x1df6a8",
+       "length": 4,
+       "shown": "4ff0030a",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen1",
+       "address": "0x1df6ac",
+       "length": 4,
+       "shown": "0825dfe8",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen2",
+       "address": "0x1df700",
+       "length": 4,
+       "shown": "4ff02d0a",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen3",
+       "address": "0x1df704",
+       "length": 4,
+       "shown": "682506e0",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen4",
+       "address": "0x1df708",
+       "length": 4,
+       "shown": "4ff0030a",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen5",
+       "address": "0x1df70c",
+       "length": 4,
+       "shown": "082502e0",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen6",
+       "address": "0x1df710",
+       "length": 4,
+       "shown": "4ff00f0a",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen7",
+       "address": "0x1df714",
+       "length": 4,
+       "shown": "2c257869",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen8",
+       "address": "0x1df7b8",
+       "length": 4,
+       "shown": "4ff0090e",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen9",
+       "address": "0x1df7bc",
+       "length": 4,
+       "shown": "102007e0",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen10",
+       "address": "0x5faf34",
+       "length": 4,
+       "shown": "18d10428",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen11",
+       "address": "0x5faf68",
+       "length": 4,
+       "shown": "042841d1",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen12",
+       "address": "0xd2e528",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen13",
+       "address": "0xd2e52c",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen14",
+       "address": "0xd2e550",
+       "length": 4,
+       "shown": "00002600",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen15",
+       "address": "0xd2e554",
+       "length": 4,
+       "shown": "80029401",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen16",
+       "address": "0xd2e578",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen17",
+       "address": "0xd2e57c",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen18",
+       "address": "0xd2e5a0",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen19",
+       "address": "0xd2e5a4",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen20",
+       "address": "0xd2e5c8",
+       "length": 4,
+       "shown": "00002600",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen21",
+       "address": "0xd2e5cc",
+       "length": 4,
+       "shown": "80029401",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen22",
+       "address": "0xd2e5f0",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen23",
+       "address": "0xd2e5f4",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen24",
+       "address": "0xd2e618",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen25",
+       "address": "0xd2e61c",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen26",
+       "address": "0xd2e640",
+       "length": 4,
+       "shown": "00002600",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen27",
+       "address": "0xd2e644",
+       "length": 4,
+       "shown": "80029401",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen28",
+       "address": "0xd2e668",
+       "length": 4,
+       "shown": "00003c00",
+       "state": "STOCK"
+      },
+      {
+       "name": "screen29",
+       "address": "0xd2e66c",
+       "length": 4,
+       "shown": "80026801",
+       "state": "STOCK"
+      }
+     ],
+     "libmpr_sites": [
+      "lm 0x21fb0c at 0x7f527f4b0c bytes 20040054  STOCK",
+      "lm 0x21fc68 at 0x7f527f4c68 bytes 80030054  STOCK",
+      "lm 0x21ff3c at 0x7f527f4f3c bytes 060e8152  STOCK",
+      "lm 0x220074 at 0x7f527f5074 bytes 060e8152  STOCK",
+      "lm 0x222330 at 0x7f527f7330 bytes 01c08352  STOCK",
+      "lm 0x222334 at 0x7f527f7334 bytes 011ca272  STOCK",
+      "lm 0x250264 at 0x7f52825264 bytes a0ff08a9  STOCK",
+      "lm 0x250268 at 0x7f52825268 bytes e20315aa  STOCK",
+      "lm 0x25026c at 0x7f5282526c bytes 80ba4079  STOCK",
+      "lm 0x250274 at 0x7f52825274 bytes bf630239  STOCK",
+      "lm 0x250278 at 0x7f52825278 bytes a07300b9  STOCK",
+      "lm 0x25027c at 0x7f5282527c bytes 80be4079  STOCK",
+      "lm 0x250280 at 0x7f52825280 bytes bf030239  STOCK",
+      "lm 0x250284 at 0x7f52825284 bytes a07700b9  STOCK",
+      "lm 0x250288 at 0x7f52825288 bytes 20008052  STOCK",
+      "lm 0x25028c at 0x7f5282528c bytes bfa30239  STOCK",
+      "lm 0x250290 at 0x7f52825290 bytes a0e30139  STOCK",
+      "lm 0x250294 at 0x7f52825294 bytes 804a40b9  STOCK",
+      "lm 0x250298 at 0x7f52825298 bytes bfaf00b9  STOCK",
+      "lm 0x25029c at 0x7f5282529c bytes a07f00b9  STOCK",
+      "lm 0x2cb10e at 0x7f528a010e bytes 7008  STOCK",
+      "lm 0x2cb13e at 0x7f528a013e bytes 7008  STOCK",
+      "lm 0x2cb186 at 0x7f528a0186 bytes 7008  STOCK",
+      "lm 0x2cb1b6 at 0x7f528a01b6 bytes 7008  STOCK"
+     ],
+     "avcam_stock": 101,
+     "avcam_target": 0,
+     "avcam_other": 0,
+     "avcam_guards": [
+      "guard unit_rows_0_2 0x395068 len 48  SAME",
+      "guard clip_rows_2_7 0x39337c len 96  SAME",
+      "guard descriptors_0_3 0x395108 len 576  SAME"
+     ],
+     "problem_lines": [],
+     "diagnostic_problem_lines": [],
+     "pages": 0,
+     "kernel_command_line": "init=/sbin/init ramdisk_size=8192 rw noatime slab_max_order=0 page_alloc.minkb=128 page_alloc.lokb=10240 page_alloc.hikb=11264 swiotlb=noforce threadirqs manage.irqd=129 pcie_pme=nomsi pcie_hp=nomsi coredump.coremode=1 heap_profile.records=0 adrs_conv.debug=1 adrs_conv.null=Y wdt.timeout=500 warm.mode=2 warm.zerolen=64 basic.prof_path=/log/ssbi_prof.bin udif.perr_enable=0 coherent_pool=384K cfg.uart=1 exception.stop=1 error.remote=2 pm.pasr0=0xFE dwc3.dwc3_typec_flipped=1 pcie.noaer1=1 pcie.noaer2=1 pcie.vboost1=4 pcie.vboost2=4 pcie.aspm0=3 pcie.aspm1=3 pcie.aspm2=3 pcie.aspm4=3 pcie.tmo1=1 pcie.axitmo1=1 pcie.tmo2=1 pcie.axitmo2=1 pcie.prsntmo1=50 pcie.prsntH_1=50 pcie.prsntL1_1=0 pcie.prsntL2_1=0 pcie.prsntmo2=50 pcie.prsntH_2=50 pcie.prsntL1_2=0 pcie.prsntL2_2=0 error.abt_o=17,6 error.abt_i0=17,5 error.led=18,0 pm.poff=18,6 pcie.prsnt2=17,19 error.alg_i=17,17 pcie.prsnt1=17,20 ip=off root=/dev/ram0 rootfstype=ext2 console=ttynull0 exception.reboot=1 wdt.mode=1 stack_usage=0 initrd=0x408000000,0x1000000 boottime=0x00020000@0x400020000 klog.addr=0x400040000 klog.size=0x40000 pm.resume=0x403E21050 pm.sus_error=0x403E21064 wbi_memclr=0x403E210EC mem=4G memrsv=0x400000@0x402000000 tmonitor.addr=0x402000000 tmonitor.size=0x400000 tmonitor.mask=0xF memrsv=0x00001000@0x400000000 memrsv=0x00060000@0x400020000 memrsv=0x01000000@0x401000000:ex memrsv=0x00200000@0x403e00000:uc memrsv=0x00600000@0x404000000 memrsv=0x01000000@0x405000000 memrsv=0x00200000@0x410000000 memrsv=0x09E00000@0x410200000:uc memrsv=0x04000000@0x420000000 memrsv=0x0C400000@0x424000000 memrsv=0xCFC00000@0x430400000:uc wbimem=0x00022000@0x403E00000 wbimem=0x00780000@0x405000000 wbimem=0x00224000@0x410200000 wbimem=0x00BA0000@0x410524000",
+     "kernel_version": "Linux version 4.9.337-scel+ (jp10239@dic-build-scm-u20-028) (gcc version 6.4.0 (20201211 (Sony CE Linux 14.0.1.0)) ) #1 SMP PREEMPT Thu Dec 25 08:15:40 JST 2025"
+    }
+   }
+  },
+  "stop_request_sent": false
+ }
+}

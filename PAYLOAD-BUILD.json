@@ -1,0 +1,14 @@
+{
+  "D21": {
+    "sha256": "4ee12b7786897edf047277398dd8e2d539a36b527d991919bc56448818bb1d66",
+    "bytes": 59632,
+    "relative_relocations": 16,
+    "init": "0xe90c"
+  },
+  "D22": {
+    "sha256": "3083d1becf6e8b707de352288aab26ccc8ed2076908b0c4d7e7de686e6f70e26",
+    "bytes": 5048,
+    "relative_relocations": 0,
+    "init": "0x16ac"
+  }
+}

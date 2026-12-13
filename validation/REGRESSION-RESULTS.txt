@@ -1,0 +1,7 @@
+PASS callback activity immediately after preflight is captured and settled for500ms instead of V10 instant abort; full write gate still runs
+PASS REC is cancelled between accepted request and worker scheduling, before activation starts
+PASS compiled REC hook cancels an early start during post-preflight settling, activation completes READY; fresh start delegates normally after READY
+PASS native Movie rebuild resetting a profile byte is detected by fresh read-only preflight; no READY or successful-On publication
+PASS native transition epoch changing during final verification/settling prevents READY even when profile bytes match
+PASS pre-apply stock fault keeps native transition/format/pin completion delegates alive while REC remains cancelled; no profile writes
+LIMIT native queues/resources and REC delegate are modeled; companion stock instruction test checks cancellation never calls StartRec; physical hang not reproduced

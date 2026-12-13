@@ -1,0 +1,2 @@
+PASS actual stock file-wrapper instructions: Open(path,out_handle,7), Read/WriteAndFlush(handle,buffer,count), Close(handle), Mkdir(path); counts/error returns propagated; not-ready refuses before operation
+LIMIT: native locking, media lookup and lower driver operations modeled; physical card behavior unverified

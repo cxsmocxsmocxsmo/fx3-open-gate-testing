@@ -1,0 +1,7 @@
+PASS Movie boot On accepted with warm history; automatic Photo, two stable known-capacity snapshots, full671-site preflight/apply/readback, automatic Movie; real compiled write gate checked for every patch write
+PASS automatic Off retains playback and returns Movie; re-On is capacity/preimage gated rather than history-only denied (repeated hardware toggles not certified)
+PASS post-restart journal recovery has zero mode/profile/card writes
+PASS undersized output, unknown allocation layout, invalid pointer, changing pool and changing unit all stop in Photo before profile writes; no forced Movie return
+PASS native timeout, rollback, logger/clock errors and interrupted sleeps fail safely; monotonic waits do not advance early
+PASS all twenty hook protection/publication failures roll back
+LIMIT native scheduling/DMA/resources modeled. Known CP output capacity check is not proof of all buffer lifecycles; Movie-boot hardware recording still experimental

@@ -1,0 +1,2 @@
+PASS actual native open-mode selector: Sony flags 0x13 select a+ append mode without create/truncate and publish a file handle
+LIMIT: parser and lower filesystem fopen modeled; physical append behavior remains hardware-unverified

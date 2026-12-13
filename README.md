@@ -1,0 +1,21 @@
+# FX3 7.02 — Open Gate Guarded V12
+
+V12 repairs the confirmed transaction/diagnostic defects found in the V11 review and adds a tested mitigation for transient callback contention at the sensor-record boundary. **The camera cause is not conclusively established, and V12 remains a supervised RAM test candidate.** Boot normally in Movie; Photo/apply/Movie remains automatic. No manual Photo boot is required.
+
+Changes:
+
+- Every profile-write guard and transaction checkpoint can wait briefly for active callbacks to settle. A shared1000ms monotonic budget prevents repeated long waits during rollback. A wrong desired/current mode, non-normal option, recording state, fault or missing resource gate still refuses immediately. There is no Sony integration mutex, forced mode restoration or Movie-mode profile write. Polling is not atomic exclusion against every possible native callback.
+- The first transaction error and first rollback error are preserved separately. Rollback verification no longer replaces the original cause with40000000. Recovery status distinguishes not attempted, baseline verified and unverified.
+- Both runtime sensor records are rechecked before the static patch writes begin and again just before each record update. Every changed static site and each sensor-record update gets immediate readback, followed by full target verification. Foreign/unknown owned bytes are not overwritten during rollback; unowned sensor fields remain preserved by the existing bulk-record design.
+- Fault is latched before cleanup/logging after a failed operation. Sony stock callbacks still forward after a pre-apply stock failure; altered/unknown imaging remains protected. REC stays cancelled while busy, faulted or incomplete.
+- Diagnostics retain domain/address, read versus mismatch/write/checkpoint failure, expected/actual prefixes where valid, guard context and phase-associated native events. Card checkpoints and USB collection expose these fields. Native callbacks never perform card IO. Non-idle RAM evidence can still be lost on battery removal.
+
+The V7 profile/geometry/metadata/playback remains unchanged:3840x2560 container/SPS, XML VideoLayout height2560 without false16:9. Canonical Sony VideoFrame codec-name token may retain2160 for native parsing. Off restores native recording/metadata, leaving shared playback support until full cold boot. V11's post-Movie full read-only verification, unchanged native transition epoch check and READY gate remain.
+
+V11's55-event journal confirms that capacity and preflight passed, then application stopped around sensor record0. Its40000000 may be a rollback error. The operator left MODE/REC untouched. The rejected Movie event is unstamped in V11 and could be from USB entry after failure; it is not proved to be the trigger. V12 associates native events with backend phase/busy/applying/native/fault state. Transient callback and actual mode-loss paths are both tested in software, without counting either as the physical diagnosis.
+
+Read TEST-SEQUENCE.md. Menu: **Setup > Operation Customize > Open Gate Guarded V12**. Select On and promptly close MENU. **Live status must explicitly say READY - Open Gate3.8K before REC.** The3:2 picture or Movie overlays alone are insufficient. A real conflict/mismatch still results in Failed, not a forced READY.
+
+Use the same identified Sony CEA-G160 card in slot1 only. New **FX3T015/TRACE.LOG** preserves older journals. Collect-Results.cmd exports **guarded-og-v12-results.zip** via the working camera USB connection. Collection retains all ten hooks/profile bytes until full cold boot. Diagnostic card files persist. The USB loader temporarily stages/removes a helper on service flash; native mode requests may update ordinary settings. No firmware/startup installer is included.
+
+All payload units now compile -Oz; fresh compiled integration, exhaustive transaction rollback, IO, regression, host and resource checks are provided. Native queues/sensor/DMA/cache behavior remains modeled in offline checks. The native cancellation instruction test checks that the existing cancellation flag avoids StartRec, not every physical button route. V12 physical On/record/stop/Off/playback is pending. No4.2K/RAW/new HDMI/S&Q/other-rate or repeated-cycle support is certified. Native/driver/filesystem calls may hang beyond polling deadlines.

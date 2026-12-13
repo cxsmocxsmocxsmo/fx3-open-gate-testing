@@ -1,0 +1,4 @@
+PASS actual stock native request instructions: mode 2 option0; paired properties142/144, native notifications, cancellation IDs24/25/26/2f and final native flush; alias ABI w0/w1
+PASS actual stock native request instructions: mode 3 option0; paired properties142/144, native notifications, cancellation IDs24/25/26/2f and final native flush; alias ABI w0/w1
+PASS native Photo2/option0 and Movie3/option0 callers match guarded requested arguments
+LIMIT model scope/derived-state helpers and asynchronous native queue execution stubbed; this proves request calling convention and root instruction behavior, not physical transition safety/completion

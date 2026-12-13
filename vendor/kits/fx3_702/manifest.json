@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "body_id": "fx3_702",
+  "camera": "ILME-FX3 (FX3)",
+  "firmware": "7.02",
+  "version_txt": "39180_21.2025122503",
+  "toolchain": "ziglang 0.13.0 (clang 18.1.6)",
+  "persistent_writes": true,
+  "device_info": {
+    "file": "DeviceInfo.xml",
+    "sha256": "e44713178fad970870ead845c93abdfcf150c418de11b306da91f2d09d67c1b7",
+    "size": 517
+  },
+  "readonly": {
+    "check": {
+      "file": "libJit_fx3_check.so",
+      "sha256": "f840c3c7f05ea4897a73ed5a157956b2db91ef6e526aead34493633916584d1c",
+      "size": 57856,
+      "level": 101,
+      "summary": "Coherent read-only preflight check (fx3read_v2: 55 cp + 12 lm + 101 av sites)"
+    },
+    "dump": {
+      "file": "libJit_fx3_dump.so",
+      "sha256": "7c7fc61ceb411b55bed056c0cd31201716a2dbcb97e5f147f776ae0305ab56ec",
+      "size": 61416,
+      "level": 102,
+      "summary": "Coherent read-only diagnostic dump + coprocessor pages (fx3read_v2)"
+    }
+  },
+  "packs": {},
+  "steps": {
+    "D21": {
+      "file": "libJit_fx3_D21.so",
+      "sha256": "4ee12b7786897edf047277398dd8e2d539a36b527d991919bc56448818bb1d66",
+      "size": 59632,
+      "level": 21,
+      "summary": "V12 RAM candidate: ordinary Movie boot, native Photo apply/Movie readback, per-write/checkpoint bounded callback settling, immediate readback, separate primary/rollback evidence, immediate fault latch, READY required"
+    },
+    "D22": {
+      "file": "libJit_fx3_D22.so",
+      "sha256": "3083d1becf6e8b707de352288aab26ccc8ed2076908b0c4d7e7de686e6f70e26",
+      "size": 5048,
+      "level": 22,
+      "summary": "Collect V12 primary/rollback/guard/event-phase diagnostics and journal; retain hooks/profile until full cold boot"
+    }
+  },
+  "fused_presets": {},
+  "persistent_write_scope": "New identity-matched slot1 FX3T015/TRACE.LOG; append/flush/close diagnostics; no old journal overwrite",
+  "firmware_persistence": false,
+  "startup_installation": false,
+  "imaging_parameter_writes": true,
+  "imaging_profile_patch_writes": true,
+  "native_mode_changes": true
+}

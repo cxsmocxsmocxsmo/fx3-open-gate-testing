@@ -1,0 +1,177 @@
+{"t": 0.547, "kind": "pnp", "label": "start", "devices": [{"instance_id": "USB\\VID_054C&PID_0DA1\\***46", "class": "libusb-win32 devices", "name": "ILME-FX3", "service": "libusb0", "status": "OK"}]}
+{"t": 0.578, "kind": "note", "text": "SCSI TEST UNIT READY and INQUIRY through PMCA-RE MscDevice"}
+{"t": 3.672, "kind": "note", "text": "Sony DSC is a camera in mass storage mode (054c:0da1)"}
+{"t": 3.672, "kind": "note", "text": "Switching to service mode"}
+{"t": 3.672, "kind": "usb_vendor_out", "dev": "msc", "name": "START_SENSER", "request": 1, "value": "0x37ff", "index": "0xd7aa"}
+{"t": 3.687, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "1bbae43d017c089d4e18f4ed"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffc000001ccd7c1f7cc3504"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "d5c52a364f408ebc98c40fee"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "c898375f01b912072b5b5fca"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffc000001a890cbf04998cb"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "43a9bc527917816d5bfb34d6"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "c3f33c0401a539d5b2673311"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffc000001b77b952d64bf62"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "3c92c369203d23ceee39af48"}
+{"t": 3.703, "kind": "usb_out", "dev": "msc", "bytes": 516, "head": "fffa00000000000000000000"}
+{"t": 3.703, "kind": "usb_in", "dev": "msc", "asked": 516, "bytes": 516, "head": "10ceef2b0118007c9dce4214"}
+{"t": 3.703, "kind": "note", "text": "Waiting for the camera to switch"}
+{"t": 5.234, "kind": "pnp", "label": "after the switch", "devices": [{"instance_id": "USB\\VID_054C&PID_0336\\***&1", "class": "libusb-win32 devices", "name": "Sony USB Device", "service": "libusb0", "status": "OK"}]}
+{"t": 5.234, "kind": "note", "text": "Found a camera in service mode"}
+{"t": 5.234, "kind": "note", "text": "Authenticating"}
+{"t": 5.234, "kind": "usb_vendor_out", "dev": "senser", "name": "START_SENSER", "request": 1, "value": "0x37ff", "index": "0xd7aa"}
+{"t": 5.265, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "05fff9f801bf17b55615fb5e"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffc000001af058043d3ea8c"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "5a97a564d96b884568920c44"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "13fbebfc01ced4c42981cf2d"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffc000001b2f94362cfa8da"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "1eb9e142722fe7915a9d7631"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffe00000000000000000000"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "294cd6ab014325f8a012a238"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffc00000183fd31cff01b92"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "60629f991c0e5bbbaa343c5a"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 516, "head": "fffa00000000000000000000"}
+{"t": 5.281, "kind": "usb_in", "dev": "senser", "asked": 516, "bytes": 516, "head": "8f0470f501cec15118d66a07"}
+{"t": 5.281, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 40, "hex": "01100f40002e2e2f2e2e2f7573722f73686172652f706d62702f446576696365496e666f2e786d6c"}
+{"t": 5.281, "kind": "usb_out", "dev": "senser", "bytes": 52, "head": "280000004000010000000000"}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000010003000000"}
+{"t": 5.297, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 1, "response": 0, "have": 0}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.297, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.297, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.297, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "070000004000020000000000"}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "090200004000020003000000"}
+{"t": 5.297, "kind": "service_header", "size": 521, "pfunc": 64, "sequence": 2, "response": 0, "have": 0}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 1024, "bytes": 521, "head": "000000003c3f786d6c207665"}
+{"t": 5.297, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 521, "sha256": "779e9e080b054f505829de13a42829881dcf1bf6cf635c15daa376094c5d2630"}
+{"t": 5.297, "kind": "note", "text": "Known-answer read: DeviceInfo.xml equals the 7.02 file"}
+{"t": 5.297, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 27, "hex": "01100f40002f746d702f6a6972697473752f6c69624a69742e736f"}
+{"t": 5.297, "kind": "usb_out", "dev": "senser", "bytes": 39, "head": "1b0000004000030000000000"}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000030003000000"}
+{"t": 5.297, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 3, "response": 0, "have": 0}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.297, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.297, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.297, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "070000004000040000000000"}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000040003000000"}
+{"t": 5.297, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 4, "response": 0, "have": 0}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "06000010"}
+{"t": 5.297, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 4, "sha256": "007f735befb1008601c096f9c645a8e791ce80a93787bc341eae042e8e29f2d7"}
+{"t": 5.297, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 41, "hex": "01100f40002e2e2f2e2e2f746d705f77627368642f72656164636865636b5f726573756c742e747874"}
+{"t": 5.297, "kind": "usb_out", "dev": "senser", "bytes": 53, "head": "290000004000050000000000"}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000050003000000"}
+{"t": 5.297, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 5, "response": 0, "have": 0}
+{"t": 5.297, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.297, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.297, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.297, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "070000004000060000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "050100004000060003000000"}
+{"t": 5.312, "kind": "service_header", "size": 261, "pfunc": 64, "sequence": 6, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 261, "head": "000000007265616463686563"}
+{"t": 5.312, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 261, "sha256": "4fa1a27ac2484aad8627f3b0f1e0bd961d639adf6f60b505b5539aae59b94f36"}
+{"t": 5.312, "kind": "note", "text": "An earlier result at /tmp_wbshd/readcheck_result.txt is the one already saved here (257 bytes). Deleting it."}
+{"t": 5.312, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 41, "hex": "01100f40002e2e2f2e2e2f746d705f77627368642f72656164636865636b5f726573756c742e747874"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 53, "head": "290000004000070000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000070003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 7, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.312, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.312, "kind": "service_out", "name": "FILE_DELETE2", "pfunc": 64, "bytes": 6, "hex": "0110124000ff"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 18, "head": "060000004000080000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000080003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 8, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.312, "kind": "service_in", "name": "FILE_DELETE2", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.312, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 41, "hex": "01100f40002e2e2f2e2e2f746d705f77627368642f72656164636865636b5f726573756c742e747874"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 53, "head": "290000004000090000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000090003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 9, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.312, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.312, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "0700000040000a0000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000a0003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 10, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "06000010"}
+{"t": 5.312, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 4, "sha256": "007f735befb1008601c096f9c645a8e791ce80a93787bc341eae042e8e29f2d7"}
+{"t": 5.312, "kind": "note", "text": "Cleared prior saved result file (/tmp_wbshd/readcheck_result.txt, status 0x00000000 (ok); now gone)"}
+{"t": 5.312, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 20, "hex": "01100f40002e2e2f2e2e2f746d702f6a62757379"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 32, "head": "1400000040000b0000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000b0003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 11, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.312, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.312, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "0700000040000c0000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000c0003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 12, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "06000010"}
+{"t": 5.312, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 4, "sha256": "007f735befb1008601c096f9c645a8e791ce80a93787bc341eae042e8e29f2d7"}
+{"t": 5.312, "kind": "note", "text": "Checks passed: no library, no result, not busy"}
+{"t": 5.312, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 27, "hex": "01100f40002f746d702f6a6972697473752f6c69624a69742e736f"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 39, "head": "1b00000040000d0000000000"}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000d0003000000"}
+{"t": 5.312, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 13, "response": 0, "have": 0}
+{"t": 5.312, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.312, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.312, "kind": "note", "text": "Sending the library (5048 bytes)"}
+{"t": 5.312, "kind": "service_out", "name": "SET_FILE2", "pfunc": 64, "bytes": 5055, "hex": "0110104000ff007f454c460201010000000000000000000300b7000100000000000000000000004000000000000000b8100000000000000000000040003800080040000c000b000600000004000000400000000000000040000000000000004000000000000000c001000000000000c00100000000000008000000000000000100000004000000000000000000000000000000000000000000000000000000a006000000000000a00600000000000000100000000000000100000005000000a006000000000000a016000000000000a0160000000000008408000000000000840800000000000000100000000000000100000006000000280f000000000000282f000000000000282f000000000000b000000000000000d80000000000000000100000000000000100000006000000d80f000000000000d83f000000000000d83f0000000000000000000000000000080003000000000000100000000000000200000006000000280f000000000000282f000000000000282f000000000000b000000000000000b000000000000000080000000000000052e5746404000000280f000000000000282f000000000000282f000000000000b000000000000000d800000000000000010000000000000051e57464060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000012000600a0160000000000000c000000000000000100000001000000010000001a000000000000000c00000001000000e323828e020000000200000001000000000000000000000000000000004a4e495f4f6e4c6f6164006c69624a69742e736f000000434f4c445f424f4f545f52455155495245443a20707269766174652055492049442072656d61696e733b20686f6f6b732f70726f66696c652062797465732072657461696e65643b20636f6c6c656374696f6e206f6e6c790a002f70726f632f73656c662f6d617073006678335f746f67676c655f7265706f727400200054585f41435455414c0052425f444f4d41494e0054585f4558504543544544002f746d705f77627368642f72656164636865636b5f726573756c742e7478740054585f4b494e4400434f4c445f424f4f545f52455155495245443a20636f6c6c656374696f6e206f6e6c793b20616c6c20766f6c6174696c6520686f6f6b732f70726f66696c652062797465732072657461696e65640a0054585f56414c49440072656164636865636b2031206c6576656c2032320a6575696420300a3d3d206c6576656c2032320a006f675f746578745f737461740052425f41435455414c0054585f5052494d415259004556454e545f50484153453a006f675f686f6f6b5f64657461696c0047554152445f44455441494c3a003d3d20646f6e650a002f6c69624a6972697473752e736f0054585f444f4d41494e002f746d705f77627368642f6678335f677561726465645f6f675f7631322e736f0052425f56414c4944003078002121206d617073206d697373696e67206f72207472756e63617465643b206e6f7468696e67206973207772697474656e0a0052425f414444524553530052425f4c454e475448003078300052425f45585045435445440054585f5245434f564552590054585f414444524553530054585f4c454e475448000a003d002121206c696272617279206964656e74697479206775617264206d69736d617463683b206e6f7468696e67206973207772697474656e0a006261636b656e645f67756172645f646961670054585f4c415354006261636b656e645f6576656e745f70686173650052425f4b494e440074785f64696167002121207265736964656e74206d6f64756c6520756e617661696c61626c653b20636f6d706c65746520636c65616e75702063616e6e6f742062652065737461626c69736865643b206e6f7468696e67206973207772697474656e3b20636f6c6420626f6f740a002121207265736964656e7420415049206d697373696e673b206e6f7468696e67206973207772697474656e0a006678335f64756d6d795f726573746f726500544558545f53544154533a000a55495f53544154453a002f61707046772e736f00484f4f4b5f44455441494c3a0054585f524f4c4c4241434b0000001002009011ae41f910620d9120021fd6100200b011e640f91022079120021fd687fdffffd2ffffff62feffffd2feffffe6fcffffd4fdffff6efeffff79feffff3efdffffbafcffffa6fcffffeefeffffb0fcffff3dfeffff48fefffffffdffff56feffff7dfdffffc00080522000a072c0035fd6fd7bbaa91d0000d01f2003d52067ff70fc6f01a9fa6702a9f85f03a9f65704a9f44f05a9bfef07f91c010094600c8092e1fffff021680b91e2031faae3031faa08078052010000d4000cf8b7e90300aae8031faa0a0000d04a813f91ccffbf12eb0308aa0805009108fd51d3280100b5e00309aae807805282010bcb41010b8b010000d41f0000f108000b8bacfeff54ef010094010000d45f692b38e0fffff0008c1191ab0900b4c8ffbf127f0108eb40090054e0fffff0004c1891f8000094f30300aae0fffff000741091f4000094f40300aae0fffff0007c1391f30700b4d40700b408248c521f2003d50175ff109302088be00313aa69010094400a003408c08b52e1fffff0212019919502088be00315aa6201009460090034e0fffff000d81091c100805260023fd6200900b4e1fffff021a81791f60300aaa0023fd6f30300aae1fffff021a80b91be010094f40300aae0fffff000f41691f30300b4d40300b4e1fffff021200f91b6010094f30300aae1fffff021dc0f91b2010094f70300aa130900b4e0fffff000f01791c2000094f8031f2af9fffff039f30b911f170071c0050054e00319aabb000094e003182a60023fd6e003002a4401009418070011f7ffff17080000d0e0fffff0008c11911f813f39b0000094e0fffff000501091ad000094600c8092e1fffff021780c91224880528334805208078052010000d42001f8b7e90300aaa2ef47f9010100d021803f9108088052010000d48b010094010000d4f44f45a9f65744a9f85f43a9fa6742a9fc6f41a9fd7bc6a8c0035fd6e0fffff0007c1391e3ffff17e0fffff000581591e0ffff17e0fffff0002018918d000094f9fffff039f30b911f23007120010054e00319aa87000094e003182a60023fd6e003002a1001009418070011f7ffff17e0fffff0006c13917e000094170300b4f8031f2af9fffff039771891fafffff05a6f1391fbfffff07bf30b911f2b0071e001005465010094fc031f2a9f1300710001005465010094e003182ae1031c2ae0023fd6f80000949c070011f8ffff175c01009418070011f1ffff17e1fffff0213815914e010094f80300aae1fffff0215c14914a010094f70300aa980200b4f9031faafcfffff09c631991fafffff05a771391fbfffff07b6f13913f4b00f160010054887bb9b88003088b5100009444010094e003192a00033fd6da0000944201009439070091f5ffff17970200b4f8031faaf9fffff0391b1091fafffff05af30b91fbfffff07b6f13911f2f00f16001005431010094e00318aaca00009430010094e003182ae0023fd6c60000942e01009418070091f5ffff17e1fffff021c814911e010094400300b4f50300aaf6031faaf7fffff0f7aa0f91f8fffff018f30b91f9fffff0396f1391df8200f100020054e003162aa0023fd6a00100b4fa0300aae00317aa22000094d6060091e00316aaac000094e00318aa1d000094e0031aaaa80000940c010094f0ffff17a8ef47f92900a0520a0100d04a813f912101084b4001088b80023fd6a8ef47f90841208ba8ef07f9130100b4e000805260023fd6a0000034e000805260023fd61f741d7280000054e0fffff000180d9154ffff17e0fffff000000a9151ffff17bb000014ffc301d1f85f04a9f8031faaf44f06a9f30300aa140000d094823f91fe1300f9fa6703a9f65705a98002188b08004039480d003415040091f70318aae80000341f290071a0000054f7060091b5060091886a773868ffff351f290071e1a30091e2230091ff1700f9f616979affff00a9ae000094e00a0034f90740f92803188b896a68383fb50071410a00541a050091e1630091e223009180021a8ba300009480090034e80740f909011a8b896a69383f810071e10800540903198b2801088b08090091f80308aa1f0117ebe2000054886a78381f8100710807009141ffff5402000014180700911f0317eb82000054886a78381f81007160ffff548002188be1430091e22300918800009420060034e90740f9e8031f2a2901188b3f0117eb820500548a6a69385f8100714419497a6000005429050091f9ffff173f0117eb2a81979a3f0117ebe20000548b6a69387f8100716419497a8100005429050091f9ffff17e9030aaa080500111f0d007161fdff54e90209ebd30200b4a0020054ea031faa6b6a6a38e8030aaa4a050091b50600d18bffff354a0500d13f010aeb83010054e9031faa1f0109ebe0000054aa6a69386b6a6938290500915f010b6b40ffff5403000014e80b40f9680100b4f80316aa95ffff17e0031faaf44f46a9fe1340f9f65745a9f85f44a9fa6743a9ffc30191c0035fd6e01740f9f8ffff17e9031faae80309aa3f4100f1c0000054096868382a6868383f010a6b0905009120ffff541f3d00f1e0979f1ac0035fd6ffc300d1fe4f02a9e00400b4f3031faae8330091800100b40a068052090c00120a0c00332b5d01113f2900716906009100fc44d34a318b1a0a693338f30309aac0feffb5e0fffff0008011911b000094080000d0ea33009109ed47f94b0500d10a0100d04a813f916c0600f14b0100542d050091aefd50d3ee0000b56e6973380ded07f9f3030caa4e692938e9030daaf6ffff17fe4f42a95f692938ffc30091c0035fd6fe4f42a9e0fffff000a81291ffc3009101000014080000d00a0100d04a813f9109ed47f90b0040390b0100342c0500918dfd50d3ad0000b5000400914b692938e9030caaf8ffff175f69293809ed07f9c0035fd6e9031faae8031faaca0a80120b68a8386cc100518c1d00129f290071620000544c9d00910b0000146c8501518c1d00129f190071cc0a8012c30000546c0501518c1d00129f150071c80000544c8100918b010b0b08050091691109aaecffff17c80000b4290000f9420000b4480000f920008052c0035fd6e0031f2ac0035fd6e00316aaa0021fd6e00309aae1031faae2031faa28078052c0035fd6e00319aa0dffff17e0031aaa0bffff17e0031baa09ffff17000000000e000000000000000c000000000000001e000000000000000a00000000000000fbffff6f000000000100000000000000060000000000000000020000000000000b000000000000001800000000000000050000000000000068020000000000000a000000000000001600000000000000f5feff6f000000003002000000000000040000000000000050020000000000000c00000000000000ac16000000000000000000000000000000000000000000004c696e6b65723a204c4c442031382e312e3600636c616e672076657273696f6e2031382e312e36202868747470733a2f2f6769746875622e636f6d2f7a69676c616e672f7a69672d626f6f7473747261702039386263366266346663343030393838386433333934316461663662363030643230613432613536290000002e64796e73796d002e676e752e68617368002e68617368002e64796e737472002e726f64617461002e74657874002e64796e616d6963002e72656c726f5f70616464696e67002e627373002e636f6d6d656e74002e7368737472746162000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000b000000020000000000000000020000000000000002000000000000300000000000000004000000010000000800000000000000180000000000000009000000f6ffff6f020000000000000030020000000000003002000000000000200000000000000001000000000000000800000000000000000000000000000013000000050000000200000000000000500200000000000050020000000000001800000000000000010000000000000004000000000000000400000000000000190000000300000002000000000000006802000000000000680200000000000016000000000000000000000000000000010000000000000000000000000000002100000001000000320000000000000080020000000000008002000000000000200400000000000000000000000000000400000000000000000000000000000029000000010000000600000000000000a016000000000000a00600000000000084080000000000000000000000000000040000000000000000000000000000002f000000060000000300000000000000282f000000000000280f000000000000b00000000000000004000000000000000800000000000000100000000000000038000000080000000300000000000000d82f000000000000d80f000000000000280000000000000000000000000000000100000000000000000000000000000047000000080000000300000000000000d83f000000000000d80f00000000000008000300000000000000000000000000080000000000000000000000000000004c0000000100000030000000000000000000000000000000d80f0000000000007d0000000000000000000000000000000100000000000000010000000000000055000000030000000000000000000000000000000000000055100000000000005f00000000000000000000000000000001000000000000000000000000000000"}
+{"t": 5.312, "kind": "usb_out", "dev": "senser", "bytes": 5067, "head": "bf13000040000e0000000000"}
+{"t": 5.344, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000e0003000000"}
+{"t": 5.344, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 14, "response": 0, "have": 0}
+{"t": 5.344, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.344, "kind": "service_in", "name": "SET_FILE2", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.344, "kind": "note", "text": "Write and load: status 0x00000000 (ok)"}
+{"t": 5.344, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 27, "hex": "01100f40002f746d702f6a6972697473752f6c69624a69742e736f"}
+{"t": 5.344, "kind": "usb_out", "dev": "senser", "bytes": 39, "head": "1b00000040000f0000000000"}
+{"t": 5.344, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "0400000040000f0003000000"}
+{"t": 5.344, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 15, "response": 0, "have": 0}
+{"t": 5.344, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.344, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.344, "kind": "service_out", "name": "FILE_DELETE2", "pfunc": 64, "bytes": 6, "hex": "0110124000ff"}
+{"t": 5.344, "kind": "usb_out", "dev": "senser", "bytes": 18, "head": "060000004000100000000000"}
+{"t": 5.359, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000100003000000"}
+{"t": 5.359, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 16, "response": 0, "have": 0}
+{"t": 5.359, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.359, "kind": "service_in", "name": "FILE_DELETE2", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.359, "kind": "note", "text": "Remove request: status 0x00000000 (ok)"}
+{"t": 5.359, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 27, "hex": "01100f40002f746d702f6a6972697473752f6c69624a69742e736f"}
+{"t": 5.359, "kind": "usb_out", "dev": "senser", "bytes": 39, "head": "1b0000004000110000000000"}
+{"t": 5.375, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000110003000000"}
+{"t": 5.375, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 17, "response": 0, "have": 0}
+{"t": 5.375, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.375, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.375, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.375, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "070000004000120000000000"}
+{"t": 5.375, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000120003000000"}
+{"t": 5.375, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 18, "response": 0, "have": 0}
+{"t": 5.375, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "06000010"}
+{"t": 5.375, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 4, "sha256": "007f735befb1008601c096f9c645a8e791ce80a93787bc341eae042e8e29f2d7"}
+{"t": 5.375, "kind": "note", "text": "Confirmed: /tmp/jiritsu/libJit.so is not on the camera"}
+{"t": 5.39, "kind": "service_out", "name": "SET_FILE_PATH", "pfunc": 64, "bytes": 41, "hex": "01100f40002e2e2f2e2e2f746d705f77627368642f72656164636865636b5f726573756c742e747874"}
+{"t": 5.39, "kind": "usb_out", "dev": "senser", "bytes": 53, "head": "290000004000130000000000"}
+{"t": 5.39, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "040000004000130003000000"}
+{"t": 5.39, "kind": "service_header", "size": 4, "pfunc": 64, "sequence": 19, "response": 0, "have": 0}
+{"t": 5.39, "kind": "usb_in", "dev": "senser", "asked": 512, "bytes": 4, "head": "00000000"}
+{"t": 5.39, "kind": "service_in", "name": "SET_FILE_PATH", "response": 0, "bytes": 4, "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"}
+{"t": 5.39, "kind": "service_out", "name": "GET_FILE2", "pfunc": 64, "bytes": 7, "hex": "0110114000ff00"}
+{"t": 5.39, "kind": "usb_out", "dev": "senser", "bytes": 19, "head": "070000004000140000000000"}
+{"t": 5.39, "kind": "usb_in", "dev": "senser", "asked": 12, "bytes": 12, "head": "fb3900004000140003000000"}
+{"t": 5.39, "kind": "service_header", "size": 14843, "pfunc": 64, "sequence": 20, "response": 0, "have": 0}
+{"t": 5.39, "kind": "usb_in", "dev": "senser", "asked": 14848, "bytes": 14843, "head": "000000007265616463686563"}
+{"t": 5.39, "kind": "service_in", "name": "GET_FILE2", "response": 0, "bytes": 14843, "sha256": "654a2a6a3025b83359d0ad7db97c6dfe46892147ca534150be60a0f9c937afcb"}
+{"t": 5.39, "kind": "file_saved", "name": "readcheck_result.txt", "bytes": 14839, "sha256": "b321c184bfc5d957e8df1279850eefa9bbb80e29658644d71ed3b1958d8aa0bf"}
+{"t": 5.39, "kind": "note", "text": "Result saved: 14839 bytes, header ok, effective user id see the result, 2 sections, 0 problem lines, complete"}
+{"t": 5.39, "kind": "usb_vendor_out", "dev": "senser", "name": "STOP_SENSER", "request": 1, "value": "0xc800", "index": "0x2855"}
+{"t": 5.422, "kind": "usb_vendor_out_failed", "dev": "senser", "name": "STOP_SENSER", "error": "GenericUsbException"}
+{"t": 5.422, "kind": "stop_request_failed", "error": "GenericUsbException", "likely_disconnect": true}
+{"t": 5.422, "kind": "note", "text": "Stop request failed (GenericUsbException \u2014 common on Windows libusb0 when the camera disconnects immediately while exiting service mode; check the USB list below to confirm it returned to Mass Storage)"}
+{"t": 5.422, "kind": "file_saved", "name": "fx3_report.txt", "bytes": 160, "sha256": "4c83805114b8dab556bdffa4a268c4c285e40fea81078db570b2afa72f7ccbb9"}
+{"t": 5.422, "kind": "note", "text": "ILME-FX3 7.02 step D22: Collect V12 primary/rollback/guard/event-phase diagnostics and journal; retain hooks/profile until full cold boot"}
+{"t": 5.422, "kind": "note", "text": "OUTCOME: UNKNOWN"}
+{"t": 5.422, "kind": "note", "text": "None"}
+{"t": 8.953, "kind": "pnp", "label": "after the stop request", "devices": [{"instance_id": "USB\\VID_054C&PID_096F\\***46", "class": "HIDClass", "name": "Sony Device", "service": "HidUsb", "status": "OK"}, {"instance_id": "HID\\VID_054C&PID_096F\\***00", "class": "HIDClass", "name": "HID-compliant device", "service": null, "status": "OK"}]}
